@@ -12,7 +12,6 @@ function App() {
   const [isloading, setLoading] = useState(false);
 
   useEffect(() => {
-    const controller = new AbortController();
 
     setLoading(true);
     apiClient
